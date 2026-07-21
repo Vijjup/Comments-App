@@ -1,0 +1,115 @@
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}
+
+/* Write your CSS here */
+.comment-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.profile-name-comment-time-container {
+  display: flex;
+}
+
+.profile-letter {
+  height: 40px;
+  width: 40px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 20px;
+  color: #ffffff;
+  font-family: 'Roboto';
+}
+
+.name-comment-time-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.name-time-container {
+  display: flex;
+}
+
+.name {
+  color: #1e293b;
+  font-family: 'Roboto';
+  font-size: 20px;
+}
+
+.time {
+  color: #cbd2d9;
+  font-size: 15px;
+  font-family: 'Roboto';
+}
+
+.comment {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 17px;
+}
+
+.like-delete-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.like-container {
+  display: flex;
+}
+
+.like-btn {
+  background-color: transparent;
+  border: none;
+}
+
+.like-img {
+  height: 20px;
+  margin-right: 20px;
+}
+
+.like {
+  color: #0b69ff;
+  font-size: 18px;
+  font-family: 'Roboto';
+}
+
+.btn-container {
+  background-color: transparent;
+  border: none;
+}
+
+.delete-icon {
+  height: 20px;
+}
+
+.horizontal-line {
+  border: none;
+  border-top: 1px solid #1e293b;
+  margin: 16px 0;
+}
